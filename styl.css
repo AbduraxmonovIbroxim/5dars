@@ -1,0 +1,23 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+div h1{
+    display: -webkit-inline-box;
+    gap: 500px;
+    size: 50px;
+}
+div p{
+    width: 500px;
+    height: 500px;
+    
+}
+div img{
+    width: 232.66px;
+    height: 175px;
+}
+div{
+    display: -webkit-inline-box;
+    text-align: center;
+}
